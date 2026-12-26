@@ -5,6 +5,10 @@ title: Attempt to extract caffeine from tea, part 1 (and 1.2)
 translated: true
 ---
 
+# UPDATE 26-12-26
+Это сольват кофеина, для нормального нужно упаривать и потом сошкрябывать, выход будет меньше визуально. Потом можно несколько раз пройтись растворителем
+# старая запись
+
 I dissolved 2 tablespoons (eating spoons) of loose tea in 75 ml of water. Brewed it in a microwave.
 
 Tea at first:
