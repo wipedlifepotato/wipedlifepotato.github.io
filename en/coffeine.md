@@ -9,6 +9,11 @@ translated: true
 Это сольват кофеина, для нормального нужно упаривать и потом сошкрябывать, выход будет меньше визуально. Потом можно несколько раз пройтись растворителем
 # старая запись
 
+# UPDATE 26-12-26
+This is a caffeine solvate. To get the proper product, you need to evaporate the solvent and then scrape it off; the yield will look smaller. After that, you can rinse it with solvent a few times.
+
+# Old note
+
 I dissolved 2 tablespoons (eating spoons) of loose tea in 75 ml of water. Brewed it in a microwave.
 
 Tea at first:
